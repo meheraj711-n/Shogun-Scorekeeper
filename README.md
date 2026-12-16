@@ -15,3 +15,7 @@ Recovered from the owner's `Shogun-Offline-v2.3.apk`. The HTML/CSS/JS, embedded 
 - Do not uninstall an installed copy with saved scores just to test this project. Debug signing differs from the original release signing; in-place installation requires the original matching certificate and a suitable version code. Release bundles need owner-controlled signing.
 - APK does not include the user's installed match data. The original APK should be retained separately as a backup.
 - Recovery checks are recorded in `RECOVERY.md`. No Android compilation, emulator run, signing verification, or device update has been performed in this environment.
+
+## License
+
+Original project code and documentation are available under the [MIT License](LICENSE). Third-party fonts, libraries and assets remain subject to their respective licenses and notices; the MIT license does not supersede those terms.
